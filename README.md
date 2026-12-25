@@ -1,4 +1,4 @@
-# Hi, I'm Your Name 👋
+# Hi, I'm Jureji 👋
 
 ### 💻 Full-Stack Developer | Building for the Web
 
@@ -20,23 +20,16 @@ Welcome to my GitHub profile! I enjoy creating modern, responsive, and user-frie
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 🚀 Featured Projects
-
-> Replace these examples with your own projects.
-
-- **Project One** — A responsive website built with HTML, CSS, and JavaScript.
-- **Project Two** — A modern web application built with React.
-
 ## 📈 GitHub Contributions
 
-Replace `YOUR_USERNAME` below with your GitHub username.
+Replace `jurejih5-art` below with your GitHub username.
 
 ![Contribution Graph](https://ghchart.rshah.org/YOUR_USERNAME)
 
 ## 🤝 Connect With Me
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Email: your-email@example.com
+- GitHub: [@jurejih5-art](https://github.com/jurejih5-art)
+- Email: jurejih5@example.com
 
 ---
 
