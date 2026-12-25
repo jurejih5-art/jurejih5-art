@@ -1,91 +1,43 @@
-<div align="center">
+# Hi, I'm Your Name 👋
 
-# `JUREJI`
+### 💻 Full-Stack Developer | Building for the Web
 
-### `IT SPECIALIST` · `TECH ENTHUSIAST`
+Welcome to my GitHub profile! I enjoy creating modern, responsive, and user-friendly digital experiences, and I'm always learning new tools and techniques.
 
-<img src="assets/terminal-skull.svg" width="180" alt="Orange terminal-style skull and crossbones artwork">
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  $ whoami                                                    │
-│  JUREJI                                                      │
-│                                                              │
-│  IT Specialist | Developer | Problem Solver                 │
-│                                                              │
-│  $ mission                                                   │
-│  Turning ideas into practical technology.                   │
-│  Learning, building, troubleshooting, and improving.        │
-│                                                              │
-│  $ status                                                    │
-│  ONLINE  •  ALWAYS LEARNING  •  BUILDING                     │
-└──────────────────────────────────────────────────────────────┘
-```
-
-[GitHub](https://github.com/jurejih5-art) · [Repositories](https://github.com/jurejih5-art?tab=repositories)
-
-</div>
+- 🔭 Currently building web development projects
+- 🌱 Learning and exploring modern web technologies
+- 💡 Interested in software engineering, clean UI, and problem-solving
+- 📫 Contact: your-email@example.com
 
 ---
 
-## `01` / ABOUT
+## 🛠️ Tech Stack
 
-```bash
-$ cat about.txt
-```
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-- 👋 Hi, I'm **JUREJI**.
-- 🖥️ IT Specialist interested in software, systems, and technology.
-- 🧠 I enjoy learning how things work and solving technical problems.
-- 🔧 Focused on building useful projects and developing my skills.
+## 🚀 Featured Projects
 
-## `02` / TECH STACK
+> Replace these examples with your own projects.
 
-| Category | Technologies |
-|:--|:--|
-| Languages | Python · JavaScript · SQL |
-| Web | HTML · CSS |
-| Interests | IT systems · Software development · Troubleshooting |
+- **Project One** — A responsive website built with HTML, CSS, and JavaScript.
+- **Project Two** — A modern web application built with React.
 
-## `03` / GITHUB ACTIVITY
+## 📈 GitHub Contributions
 
-<div align="center">
+Replace `YOUR_USERNAME` below with your GitHub username.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jurejih5-art&show_icons=true&hide_border=true&bg_color=1b1b1b&title_color=ff8c32&text_color=e6e6e6&icon_color=ff8c32&rank_icon=github" alt="JUREJI's GitHub statistics">
+![Contribution Graph](https://ghchart.rshah.org/YOUR_USERNAME)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jurejih5-art&layout=compact&hide_border=true&bg_color=1b1b1b&title_color=ff8c32&text_color=e6e6e6" alt="Most used languages">
+## 🤝 Connect With Me
 
-<img src="https://streak-stats.demolab.com?user=jurejih5-art&hide_border=true&background=1b1b1b&ring=ff8c32&fire=ff8c32&currStreakLabel=ff8c32&sideLabels=e6e6e6&dates=aaaaaa&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub contribution streak">
-
-</div>
-
-## `04` / CURRENT FOCUS
-
-```text
-[+] Improving my IT and programming skills
-[+] Practicing Python and JavaScript
-[+] Learning database concepts with SQL
-[+] Building and documenting projects
-```
-
-## `05` / CONNECT
-
-<div align="center">
-
-**Let's connect and build something useful.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-jurejih5--art-ff8c32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jurejih5-art)
-
-</div>
+- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- Email: your-email@example.com
 
 ---
 
-<div align="center">
-
-```text
-"Stay curious. Keep building. Keep improving."
-```
-
-<sub>© JUREJI · Personal GitHub Profile</sub>
-
-</div>
+⭐ Thanks for visiting my profile!
